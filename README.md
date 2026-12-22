@@ -5,7 +5,7 @@ Recruiting-Landingpage für eine Stelle: **Ingenieur/Techniker/Mechatroniker (m/
 - `index.html` – komplette Seite, kein Build-Schritt
 - `bilder/` – Logos und Fotos von visuelle-technik.de
 - `fonts/` – Hausschrift Assistant, lokal eingebunden
-- `creatives/` – Meta-Creatives und Facebook-Bilder, neu rendern mit `node creatives/build.cjs`
+- `creatives/` – Facebook-Bilder und drei Motive (`licht`, `pruefung`, `standort`) je als Post 4:5, Story 9:16 und Querformat 1,91:1. Neu rendern: `node creatives/build.cjs`
 
 ## Live schalten
 
