@@ -5,7 +5,9 @@ Recruiting-Landingpage für eine Stelle: **Ingenieur/Techniker/Mechatroniker (m/
 - `index.html` – komplette Seite, kein Build-Schritt
 - `bilder/` – Logos und Fotos von visuelle-technik.de
 - `fonts/` – Hausschrift Assistant, lokal eingebunden
-- `creatives/` – Facebook-Bilder und drei Motive (`licht`, `pruefung`, `standort`) je als Post 4:5, Story 9:16 und Querformat 1,91:1. Neu rendern: `node creatives/build.cjs`
+- `creatives/` – Facebook-Profil- und Titelbild im Stil der Firma (`node creatives/build.cjs`) und die Anzeigen im Stil von Fachkräfte Kompass (`node creatives/build-fk.cjs`): Motive `dank-dir`, `13-gehaelter`, `das-alles`, je als Post 4:5, Story 9:16 und Querformat 1,91:1
+
+Auf den Anzeigen stehen weder Name noch Logo des Arbeitgebers. In `foto-messstation.jpg` und `foto-pruefplatz.jpg` sind die Firmenaufkleber auf den Geräten deshalb wegretuschiert.
 
 ## Live schalten
 
