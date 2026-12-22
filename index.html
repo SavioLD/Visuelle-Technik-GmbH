@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ingenieur/Techniker/Mechatroniker (m/w/d) in Gengenbach · Karriere bei Visuelle Technik</title>
+<meta name="description" content="Visuelle Technik GmbH in Gengenbach sucht Ingenieur/Techniker/Mechatroniker (m/w/d) für industrielle Bildverarbeitung. 13. Monatsgehalt, 30 Tage Urlaub, Gleitzeit. In unter 60 Sekunden bewerben, ohne Lebenslauf." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#1c2b3a" />
+<meta name="geo.region" content="DE-BW" />
+<meta name="geo.placename" content="Gengenbach" />
+<link rel="canonical" href="https://saviold.github.io/Visuelle-Technik-GmbH/" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:site_name" content="Visuelle Technik GmbH" />
+<meta property="og:title" content="Ingenieur/Techniker/Mechatroniker (m/w/d) in Gengenbach" />
+<meta property="og:description" content="Bring Maschinen das Sehen bei. Jetzt bei Visuelle Technik bewerben, ohne Anschreiben und Lebenslauf." />
+<meta property="og:url" content="https://saviold.github.io/Visuelle-Technik-GmbH/" />
+<meta property="og:image" content="https://saviold.github.io/Visuelle-Technik-GmbH/bilder/og.jpg" />
+<link rel="preload" href="fonts/assistant-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
+<style>
+@font-face{font-family:Assistant;font-weight:400;font-display:swap;src:url(fonts/assistant-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Assistant;font-weight:600;font-display:swap;src:url(fonts/assistant-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Assistant;font-weight:700;font-display:swap;src:url(fonts/assistant-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Assistant;font-weight:800;font-display:swap;src:url(fonts/assistant-latin-800-normal.woff2) format("woff2")}
+/* CI Visuelle Technik, blau-graues Design. Farben und Schrift nur hier ändern. */
+:root{
+  --bg:#ffffff;
+  --bg-soft:#f2f5f8;
+  --panel-2:#dfe7ee;
+  --line:rgba(28,43,58,.12);
+  --line-strong:rgba(28,43,58,.24);
+  --ink:#1c2b3a;
+  --ink-soft:#475767;
+  --ink-mute:#667686;
+  --brand:#3f6f9f;
+  --brand-dark:#335d87;
+  --brand-700:#2f5478;
+  --brand-900:#1c2b3a;
+  --brand-soft:#e8eff6;
+  --on-brand:#ffffff;
+  --grad:linear-gradient(125deg,#141f2b 0%,#24394e 46%,#42607e 100%);
+  --f-display:"Assistant",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-body:"Assistant",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --radius:16px;
+  --shadow:0 18px 50px rgba(28,43,58,.14);
+  /* Feste Höhe des Formular-Inhalts über alle Schritte, verhindert Springen. */
+  --form-min:520px;
+  --form-min-mobile:520px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--f-body);background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+::selection{background:var(--brand);color:var(--on-brand)}
+button,a,label,input{-webkit-tap-highlight-color:rgba(63,111,159,.26)}
+.shell{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--f-display);font-weight:800;line-height:1.15;letter-spacing:-.015em;color:var(--brand-900)}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+
+/* ---------- topbar ---------- */
+.topbar{position:fixed;inset:0 0 auto 0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+.topbar__inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center}
+.brand__logo{height:36px;width:auto}
+.topbar__nav{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:700;color:var(--ink-soft)}
+.topbar__nav a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:var(--f-display);font-weight:800;font-size:16px;padding:14px 28px;border-radius:10px;border:none;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;white-space:nowrap}
+.btn svg{width:18px;height:18px;stroke:currentColor;flex:0 0 auto}
+.btn--primary{background:var(--brand);color:var(--on-brand);box-shadow:0 8px 24px rgba(63,111,159,.38)}
+.btn--primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 14px 32px rgba(63,111,159,.46)}
+.btn--ghost{background:#fff;color:var(--brand-900);border:1.5px solid var(--line-strong)}
+.btn--ghost:hover{border-color:var(--brand);color:var(--brand-700)}
+.btn--white{background:#fff;color:var(--brand-900)}
+.btn--white:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(0,0,0,.18)}
+.btn--sm{padding:10px 20px;font-size:14.5px}
+.cta-short{display:none}
+@media(max-width:760px){.topbar__nav .navlink{display:none}.cta-long{display:none}.cta-short{display:inline}}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;overflow:hidden;background:var(--brand-900);padding:0}
+.hero__media{position:absolute;inset:0;background-color:#141f2b;background-image:var(--grad);background-size:cover;background-position:56% center}
+.hero__media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,26,37,.4),transparent 60%)}
+/* Eigener Stacking-Kontext: sonst ueberdeckt .hero__media den Abdunkler
+   hinter dem Text (z-index:-1) und der Kontrast bricht ein. */
+.hero .shell{position:relative;z-index:1}
+.hero__inner{position:relative;display:flex;min-height:580px}
+.hero__panel{position:relative;flex:0 0 56%;max-width:660px;display:flex;flex-direction:column;justify-content:center;padding:150px 48px 56px;color:#fff}
+.hero__panel>*{text-shadow:0 1px 14px rgba(12,20,30,.5)}
+.hero__cta .btn{text-shadow:none}
+.hero__panel::before{content:"";position:absolute;inset:0 auto 0 -100vw;width:calc(100vw + 130%);background:linear-gradient(90deg,rgba(20,31,43,.97) 0%,rgba(28,43,58,.95) 72%,rgba(36,57,78,.72) 86%,rgba(36,57,78,0) 100%);z-index:-1}
+.hero__logo{margin-bottom:26px}
+.hero__logo img{width:230px;height:auto}
+.hero__eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#b9d3ea;margin-bottom:16px}
+.hero__eyebrow .dot{width:8px;height:8px;border-radius:50%;background:#8fb9df;box-shadow:0 0 0 4px rgba(63,111,159,.30)}
+.hero h1{color:#fff;font-size:clamp(30px,4.4vw,50px);font-weight:900;line-height:1.08}
+.hero__sub{margin-top:14px;font-size:18px;font-weight:600;color:#e9eaee;max-width:470px}
+.hero__cta{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap}
+.hero__reassure{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;font-weight:700;color:#d8dade}
+.hero__reassure span{display:inline-flex;align-items:center;gap:7px}
+.hero__reassure svg{width:16px;height:16px;stroke:#8fb9df}
+@media(max-width:820px){
+  .hero__inner{min-height:0}
+  .hero__panel{flex:1 1 100%;max-width:none;padding:100px 22px 46px}
+  .hero__panel::before{inset:0 -18px;width:auto;border-radius:0;background:linear-gradient(180deg,rgba(20,31,43,.80) 0%,rgba(28,43,58,.89) 100%)}
+  .hero__media::after{background:linear-gradient(180deg,rgba(20,31,43,.2),rgba(20,31,43,.55))}
+}
+
+/* ---------- trust band ---------- */
+.trust{background:#fff;border-bottom:1px solid var(--line)}
+.trust__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line)}
+.trust__item{background:#fff;display:flex;align-items:center;gap:13px;padding:22px 20px}
+.trust__item svg{width:26px;height:26px;stroke:var(--brand-dark);flex:0 0 auto}
+.trust__item b{display:block;font-family:var(--f-display);font-weight:800;font-size:15.5px;color:var(--brand-900);line-height:1.2}
+.trust__item span{font-size:13px;color:var(--ink-mute);font-weight:600}
+@media(max-width:820px){.trust__grid{grid-template-columns:1fr 1fr}}
+
+/* ---------- sections ---------- */
+section{padding:84px 0}
+section[id],.form-card{scroll-margin-top:80px}
+.kicker{display:inline-block;font-size:12.5px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--brand-700);margin-bottom:14px}
+.sec-title{font-size:clamp(27px,4vw,40px);max-width:760px}
+.sec-lead{margin-top:16px;max-width:620px;color:var(--ink-soft);font-size:17px;font-weight:500}
+
+/* ---------- stelle ---------- */
+.jobs{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.job-grid{margin-top:44px}
+.job{position:relative;display:flex;flex-direction:column;width:100%;background:#fff;border:1.5px solid var(--line);border-radius:var(--radius);padding:34px 32px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.job:hover{transform:translateY(-5px);border-color:var(--brand);box-shadow:var(--shadow)}
+.job__icon{width:52px;height:52px;border-radius:13px;display:grid;place-items:center;background:var(--brand-soft);border:1px solid var(--line-strong);margin-bottom:18px}
+.job__icon svg{width:26px;height:26px;stroke:var(--brand-700)}
+.job h3{font-size:22px;margin-bottom:4px}
+.job__meta{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0 20px}
+.tag{font-size:11.5px;font-weight:800;color:var(--brand-700);background:var(--brand-soft);border:1px solid var(--line);padding:5px 10px;border-radius:999px}
+.job h4{font-size:12.5px;font-weight:900;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:10px}
+.job ul+h4{margin-top:2px}
+.job ul{list-style:none;display:grid;gap:9px;margin-bottom:22px;font-size:14.5px;color:var(--ink-soft);font-weight:500}
+.job ul li{display:flex;gap:9px}
+.job ul li::before{content:"";flex:0 0 6px;height:6px;border-radius:50%;background:var(--brand);margin-top:8px}
+.job ul.job__must li{font-weight:700;color:var(--ink)}
+.job ul.job__must li::before{background:var(--brand-900)}
+.job__split{display:grid;grid-template-columns:1fr 1fr;gap:6px 48px}
+@media(max-width:760px){.job__split{grid-template-columns:1fr;gap:0}}
+.job__foot{margin-top:auto;display:flex;flex-direction:column;gap:10px}
+.job__foot .btn{width:100%}
+
+/* ---------- benefits ---------- */
+.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+@media(max-width:920px){.benefit-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.benefit-grid{grid-template-columns:1fr}}
+.benefit{background:#fff;border:1.5px solid var(--line);border-radius:var(--radius);padding:24px 22px}
+.benefit__ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--brand-soft);border:1px solid var(--line-strong);margin-bottom:14px}
+.benefit__ic svg{width:23px;height:23px;stroke:var(--brand-700)}
+.benefit b{font-family:var(--f-display);font-weight:800;font-size:16.5px;display:block;margin-bottom:6px;color:var(--brand-900)}
+.benefit p{font-size:14px;color:var(--ink-soft);font-weight:500}
+
+/* ---------- process ---------- */
+.process{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;counter-reset:step}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+.step{position:relative;background:#fff;border:1.5px solid var(--line);border-radius:var(--radius);padding:28px 24px}
+.step::before{counter-increment:step;content:"0" counter(step);font-family:var(--f-display);font-weight:900;font-size:14px;color:var(--on-brand);display:inline-flex;align-items:center;justify-content:center;background:var(--brand);border-radius:8px;padding:6px 13px;margin-bottom:16px}
+.step b{font-family:var(--f-display);font-weight:800;font-size:18px;display:block;margin-bottom:8px;color:var(--brand-900)}
+.step p{font-size:14px;color:var(--ink-soft);font-weight:500}
+
+/* ---------- mid CTA ---------- */
+.midcta{position:relative;overflow:hidden;background:var(--brand-900)}
+.midcta::before{content:"";position:absolute;inset:0;background:var(--grad);opacity:.97}
+.midcta__in{position:relative;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:44px 0}
+.midcta h2{color:#fff;font-size:clamp(23px,3.4vw,32px);max-width:640px}
+.midcta p{color:#dfe1e5;font-weight:600;margin-top:6px}
+
+/* ---------- form ---------- */
+.apply{position:relative;background:var(--bg-soft)}
+.apply__reassure{margin:14px auto 0;display:flex;justify-content:center;flex-wrap:wrap;gap:8px 20px;font-size:14px;font-weight:700;color:var(--brand-700)}
+.apply__reassure span{display:inline-flex;align-items:center;gap:7px}
+.apply__reassure svg{width:17px;height:17px;stroke:var(--brand-dark)}
+.form-card{position:relative;max-width:660px;margin:36px auto 0;background:#fff;border:1.5px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}
+.apply__contact{max-width:660px;margin:18px auto 0;text-align:center;font-size:15px;font-weight:600;color:var(--ink-soft)}
+.apply__contact a{color:var(--brand-700);text-decoration:underline;white-space:nowrap}
+.form-card__head{padding:24px 32px 0}
+.progress{height:6px;background:var(--panel-2);border-radius:999px;overflow:hidden}
+.progress__bar{height:100%;width:16.6%;background:var(--brand);border-radius:999px;transition:width .35s ease}
+.progress__label{display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink-mute);margin-top:10px;font-weight:700}
+
+/* Feste Mindesthöhe: der Container ist über alle Schritte gleich hoch,
+   damit beim Wechsel nichts springt. Der Weiter-Button sitzt durch
+   margin-top:auto immer an derselben Stelle. */
+.form-card__body{padding:24px 32px 34px;min-height:var(--form-min);display:flex;flex-direction:column}
+@media(max-width:560px){.form-card__body,.form-card__head{padding-left:18px;padding-right:18px}}
+.fstep{display:none;flex-direction:column;flex:1;animation:fadeUp .3s ease}
+.fstep.is-active{display:flex}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.fstep h3{font-size:21px;margin-bottom:7px}
+.fstep .hint{font-size:14.5px;font-weight:600;color:var(--ink-mute);margin-bottom:18px}
+.fstep .hint b{font-weight:900;color:var(--brand-700)}
+.fstep .hint b.is-optional{color:var(--ink-mute)}
+.choice-grid{display:grid;gap:10px}
+.choice{position:relative;display:flex;align-items:center;gap:13px;background:#fff;border:1.5px solid var(--line-strong);border-radius:10px;padding:14px 15px;cursor:pointer;transition:border-color .15s ease,background .15s ease,transform .15s ease;font-size:15.5px;font-weight:700;color:var(--ink);box-shadow:0 1px 3px rgba(28,43,58,.05);line-height:1.3}
+.choice:hover{border-color:var(--brand);transform:translateY(-1px)}
+.choice input{position:absolute;opacity:0;pointer-events:none}
+.choice .key{flex:0 0 28px;height:28px;display:grid;place-items:center;font-family:var(--f-display);font-weight:800;font-size:13px;background:var(--brand-900);border-radius:6px;color:#fff}
+.choice.is-selected{border-color:var(--brand);background:var(--brand-soft)}
+.choice.is-selected .key{background:var(--brand);color:var(--on-brand)}
+.choice small{display:block;font-weight:600;font-size:12.5px;color:var(--ink-mute);margin-top:2px;line-height:1.35}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:13.5px;font-weight:800;margin-bottom:6px;color:var(--brand-900)}
+.field input{width:100%;padding:13px 15px;font-size:16px;font-family:var(--f-body);font-weight:500;background:#fff;border:1.5px solid var(--line-strong);border-radius:10px;color:var(--ink);outline:none;transition:border-color .15s ease,box-shadow .15s ease}
+.field input::placeholder{color:var(--ink-mute);font-weight:400}
+.field input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(63,111,159,.26)}
+.field input.is-invalid{border-color:#d84444}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.consent{font-size:12px;color:var(--ink-soft);font-weight:500;margin:8px 0 2px;line-height:1.5}
+.consent a{color:var(--brand-700);text-decoration:underline}
+.fnav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:auto;padding-top:22px}
+.btn--back{background:transparent;border:none;color:var(--ink-mute);font-size:14.5px;font-weight:800;cursor:pointer;padding:12px 6px;font-family:var(--f-body)}
+.btn--back:hover{color:var(--brand-700)}
+.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none!important;box-shadow:none!important}
+.form-error{display:none;background:rgba(216,68,68,.08);border:1px solid rgba(216,68,68,.35);color:#a62c2c;font-size:14px;font-weight:600;padding:13px 16px;border-radius:10px;margin-top:16px}
+.form-error.is-visible{display:block}
+.result{display:none;flex-direction:column;align-items:center;text-align:center;padding:30px 8px;animation:fadeUp .4s ease}
+.result.is-visible{display:flex}
+.result__icon{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:var(--brand-soft);border:1.5px solid var(--line-strong);margin-bottom:20px}
+.result__icon svg{width:33px;height:33px;stroke:var(--brand-dark)}
+.result h3{font-size:24px;margin-bottom:10px}
+.result p{color:var(--ink-soft);max-width:440px;font-size:15.5px;font-weight:500}
+.result a{color:var(--brand-700);text-decoration:underline;font-weight:700}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
+
+/* ---------- faq ---------- */
+.faq{max-width:720px;margin:44px auto 0}
+.faq details{background:#fff;border:1.5px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq summary{list-style:none;cursor:pointer;padding:18px 22px;font-family:var(--f-display);font-weight:800;font-size:16px;color:var(--brand-900);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;color:var(--brand-dark);transition:transform .2s ease}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .faq__a{padding:0 22px 20px;font-size:14.5px;color:var(--ink-soft);font-weight:500}
+
+/* ---------- footer ---------- */
+footer{padding:52px 0 36px;background:var(--brand-900);color:#d7d9dd}
+.footer__grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.footer__brand img{width:230px;height:auto;margin-bottom:6px}
+.footer__col p{font-size:14px;color:#a9aeb6;margin-top:12px;max-width:330px;font-weight:500}
+.footer__col b{font-family:var(--f-display);font-weight:800;font-size:15px;color:#fff}
+.footer__col ul{list-style:none;margin-top:12px;display:grid;gap:8px;font-size:14px;color:#a9aeb6;font-weight:500}
+.footer__col a:hover{color:#8fb9df}
+.footer__legal{margin-top:42px;padding-top:22px;border-top:1px solid rgba(255,255,255,.16);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:#8b9099;font-weight:500}
+.footer__legal a{color:#a9aeb6}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.is-in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.fstep{animation:none}}
+
+/* ---------- Sticky Mobile-CTA ---------- */
+.mobile-cta{display:none}
+@media(max-width:760px){
+  .mobile-cta{display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);transform:translateY(120%);transition:transform .3s ease}
+  .mobile-cta.is-visible{transform:none}
+  .mobile-cta .btn{width:100%;padding:16px;font-size:17px}
+  body.has-mobile-cta{padding-bottom:80px}
+}
+
+/* ---------- Mobile ---------- */
+@media(max-width:760px){
+  .shell{padding:0 18px}
+  section{padding:52px 0}
+  .topbar__inner{height:58px}
+  .brand__logo{height:27px}
+  .hero__logo{margin-bottom:20px}
+  .hero__logo img{width:190px}
+  .hero h1{font-size:29px}
+  .hero__sub{font-size:16px}
+  .hero__cta{flex-direction:column;align-items:stretch}
+  .hero__cta .btn{width:100%;padding:15px}
+  .trust__item{padding:18px 16px;gap:11px}
+  .kicker{font-size:11.5px}
+  .sec-title{font-size:25px}
+  .sec-lead{font-size:15px}
+  .job-grid,.benefit-grid,.steps{margin-top:30px}
+  .benefit-grid,.steps{gap:16px}
+  .job{padding:26px 20px}
+  .job h3{font-size:20px}
+  .midcta__in{padding:34px 0;gap:18px}
+  .midcta .btn{width:100%}
+  .form-card{margin-top:26px}
+  /* WICHTIG: min-height bleibt auch mobil gesetzt (keine Sprünge). */
+  .form-card__body{min-height:var(--form-min-mobile);padding:20px 18px 26px}
+  .form-card__head{padding:20px 18px 0}
+  .fstep h3{font-size:18px;margin-bottom:5px}
+  .fstep .hint{font-size:13px;margin-bottom:12px}
+  .choice-grid{gap:9px}
+  .choice{padding:11px 13px;font-size:14.5px;gap:11px}
+  .choice small{font-size:11.5px}
+  .field{margin-bottom:12px}
+  .field input{padding:12px 14px}
+  .fnav{padding-top:18px}
+  .fnav .btn{padding:14px 18px;font-size:15.5px;flex:1}
+  .btn--back{flex:0 0 auto}
+  .footer__grid{flex-direction:column;gap:26px}
+  .footer__legal{flex-direction:column;gap:8px}
+}
+@media(max-width:380px){
+  .hero h1{font-size:26px}
+  .choice{font-size:14.5px;padding:12px 13px;gap:11px}
+  .choice .key{flex:0 0 26px;height:26px}
+}
+@media(hover:none){.btn--primary:hover,.job:hover,.choice:hover{transform:none}}
+
+/* ---------- Ergänzungen Visuelle Technik ---------- */
+.job__foot{align-items:flex-start}
+.job__foot .btn{width:auto;min-width:280px}
+.benefit ul{list-style:none;display:grid;gap:8px;font-size:15px;color:var(--ink-soft);font-weight:600}
+.benefit li{display:flex;gap:9px;line-height:1.4}
+.benefit li::before{content:"";flex:0 0 6px;height:6px;border-radius:50%;background:var(--brand);margin-top:8px}
+.choice .key{transition:background .15s ease}
+.choice:focus-within{outline:3px solid rgba(63,111,159,.35);outline-offset:1px}
+@media(max-width:760px){.job__foot .btn{width:100%;min-width:0}}
+</style>
+</head>
+<body>
+
+<!-- ============ TOPBAR ============ -->
+<header class="topbar">
+  <div class="shell topbar__inner">
+    <a href="#top" class="brand" aria-label="Visuelle Technik GmbH, zum Seitenanfang"><img class="brand__logo" src="bilder/logo-farbig.jpg" width="1128" height="197" alt="Visuelle Technik – Industrielle Bildverarbeitung" /></a>
+    <nav class="topbar__nav" aria-label="Hauptnavigation">
+      <a class="navlink" href="#stelle">Die Stelle</a>
+      <a class="navlink" href="#benefits">Warum Visuelle Technik</a>
+      <a class="navlink" href="#ablauf">Ablauf</a>
+      <a class="btn btn--primary btn--sm" href="#bewerbung"><span class="cta-long">Jetzt bewerben</span><span class="cta-short">Bewerben</span></a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ STICKY MOBILE-CTA ============ -->
+<div class="mobile-cta" id="mobileCta"><a class="btn btn--primary" href="#bewerbung">Jetzt in 60 Sekunden bewerben</a></div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero__media" style="background-image:url(bilder/arbeitsplatz.jpg)"></div>
+  <div class="shell">
+    <div class="hero__inner">
+      <div class="hero__panel">
+        <div class="hero__logo"><img src="bilder/logo-weiss.png" width="300" height="47" alt="" /></div>
+        <span class="hero__eyebrow"><span class="dot"></span>Gengenbach · Wir stellen ein</span>
+        <h1>Ingenieur, Techniker oder Mechatroniker (m/w/d)</h1>
+        <p class="hero__sub">Bring Maschinen das Sehen bei: mit Bildverarbeitungssystemen, die du vom ersten Konzept bis zur Inbetriebnahme begleitest. Bewirb dich in unter 60&nbsp;Sekunden.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#bewerbung">Jetzt bewerben <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          <a class="btn btn--ghost" href="#stelle" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">Stelle ansehen</a>
+        </div>
+        <div class="hero__reassure"><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Kein Lebenslauf nötig</span><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Kein Anschreiben</span><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Antwort persönlich</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST BAND ============ -->
+<div class="trust">
+  <div class="shell">
+    <div class="trust__grid">
+      <div class="trust__item"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg><div><b>13. Monatsgehalt</b><span>Urlaubs- und Weihnachtsgeld</span></div></div>
+      <div class="trust__item"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><div><b>30 Tage Urlaub</b><span>Plus Gleitzeit</span></div></div>
+      <div class="trust__item"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><div><b>Flache Hierarchien</b><span>Junges Team, kurze Wege</span></div></div>
+      <div class="trust__item"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l-2-4M15 21l2-4M9 14h.01M15 14h.01"/></svg><div><b>2 Min. zum Bahnhof</b><span>Mitten in Gengenbach</span></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ STELLE ============ -->
+<section class="jobs" id="stelle">
+  <div class="shell">
+    <span class="kicker">Offene Stelle</span>
+    <h2 class="sec-title">Dein Job in der industriellen Bildverarbeitung.</h2>
+    <p class="sec-lead">Kamera, Licht, Software: Du entwickelst Systeme, die in der Produktion Fehler erkennen, bevor sie zum Problem werden.</p>
+    <div class="job-grid">
+      <article class="job reveal">
+        <div class="job__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7l1.5-3h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg></div>
+        <h3>Ingenieur/Techniker/Mechatroniker (m/w/d)</h3>
+        <div class="job__meta"><span class="tag">Gengenbach</span><span class="tag">Gleitzeit</span><span class="tag">Homeoffice nach Vereinbarung</span></div>
+        <div class="job__split">
+          <div><h4>Deine Aufgaben</h4><ul><li>Du konzipierst und integrierst kundenspezifische Bildverarbeitungs- und Vision-Systeme</li><li>Du führst eigenständig Machbarkeitsstudien für neue Bildverarbeitungskonzepte durch</li><li>Du kalkulierst und spezifizierst die Konzepte</li><li>Du präsentierst deine Konzepte</li><li>Du nimmst die Systeme beim Kunden in Betrieb</li><li>Du betreust und schulst unsere Kunden</li></ul></div>
+          <div><h4>Das setzen wir voraus</h4><ul class="job__must"><li>Technisches Studium (BA, FH, Universität), z.&nbsp;B. Bildverarbeitung, Maschinenbau, Elektrotechnik, Elektronik, Informatik oder Mathematik</li><li><span><b>oder</b> eine abgeschlossene technische Ausbildung</span></li><li><span><b>oder</b> Quereinstieg mit Berufserfahrung in der Bildverarbeitung</span></li></ul></div>
+          <div><h4>Schön, wenn du das mitbringst</h4><ul><li>Visual Studio .NET C# (Windows Forms / WPF)</li><li>MVTec HALCON</li><li>COGNEX VisionPro, In-Sight Explorer</li><li>KEYENCE Vision</li><li>Reisebereitschaft und gutes Englisch</li></ul></div>
+          <div><h4>Das bieten wir dir</h4><ul><li>13. Monatsgehalt, je zur Hälfte als Urlaubs- und Weihnachtsgeld</li><li>30 Tage Urlaub und Gleitzeit</li><li>Homeoffice nach Vereinbarung</li><li>Aussicht auf ein Firmenfahrzeug</li><li>Weiterbildung und Schulungen</li></ul></div>
+        </div>
+        <div class="job__foot"><a class="btn btn--primary" href="#bewerbung">Jetzt bewerben</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BENEFITS ============ -->
+<section id="benefits">
+  <div class="shell">
+    <span class="kicker">Warum Visuelle Technik</span>
+    <h2 class="sec-title">Hightech im Job, Schwarzwald vor der Tür.</h2>
+    <p class="sec-lead">Seit 1998 entwickeln wir in Gengenbach 2D- und 3D-Bildverarbeitungssysteme für die Industrie. Das bekommst du bei uns:</p>
+    <div class="benefit-grid">
+      <div class="benefit reveal"><div class="benefit__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg></div><b>Gehalt &amp; Extras</b><ul><li><span>Weihnachts- und Urlaubsgeld als 13.&nbsp;Monatsgehalt (50/50)</span></li><li><span>Aussicht auf ein Firmenfahrzeug</span></li><li><span>Mögliche Beteiligung an deinen Umzugskosten</span></li></ul></div>
+      <div class="benefit reveal"><div class="benefit__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><b>Zeit &amp; Flexibilität</b><ul><li><span>30 Tage Urlaub</span></li><li><span>Flexible Arbeitszeiten mit Gleitzeit</span></li><li><span>Homeoffice nach Vereinbarung</span></li></ul></div>
+      <div class="benefit reveal"><div class="benefit__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7l1.5-3h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><b>Technik</b><ul><li><span>Arbeiten mit neuester Hardware und bildgebenden Verfahren</span></li><li><span>IT-Equipment, auch zur Privatnutzung</span></li></ul></div>
+      <div class="benefit reveal"><div class="benefit__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><b>Team &amp; Führung</b><ul><li><span>Flache Hierarchien in einem jungen Team mit moderner Geschäftsführung</span></li><li><span>Kurze Entscheidungswege</span></li><li><span>Geschäfts-Events</span></li></ul></div>
+      <div class="benefit reveal"><div class="benefit__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div><b>Entwicklung</b><ul><li><span>Weiterbildung und Schulungen</span></li></ul></div>
+      <div class="benefit reveal"><div class="benefit__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div><b>Standort Gengenbach</b><ul><li><span>Bahnhof in 2 Minuten zu Fuß erreichbar</span></li><li><span>Flexible Pausen dank Innenstadtlage</span></li><li><span>Hoher Erholungswert im schönen Gengenbach</span></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABLAUF ============ -->
+<section class="process" id="ablauf">
+  <div class="shell">
+    <span class="kicker">So läuft's ab</span>
+    <h2 class="sec-title">In drei Schritten zu Visuelle Technik.</h2>
+    <div class="steps">
+      <div class="step reveal"><b>Kurz bewerben</b><p>Vier kurze Fragen beantworten, Kontaktdaten hinterlassen, fertig. Ohne Lebenslauf und Anschreiben.</p></div>
+      <div class="step reveal"><b>Wir melden uns persönlich</b><p>Erste Fragen klären wir unkompliziert am Telefon.</p></div>
+      <div class="step reveal"><b>Kennenlernen vor Ort</b><p>Du lernst Team, Technik und Arbeitsplatz in Gengenbach kennen.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MID CTA ============ -->
+<div class="midcta">
+  <div class="shell">
+    <div class="midcta__in">
+      <div><h2>Bereit für deinen nächsten Schritt?</h2><p>Nur ein paar Klicks bis zu deiner Bewerbung.</p></div>
+      <a class="btn btn--white" href="#bewerbung">Jetzt bewerben <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ BEWERBUNG ============ -->
+<section class="apply" id="bewerbung">
+  <div class="shell">
+    <div style="text-align:center">
+      <span class="kicker">Bewerbung</span>
+      <h2 class="sec-title" style="margin:0 auto">Jetzt in unter 60 Sekunden bewerben</h2>
+      <div class="apply__reassure"><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Kein Anschreiben</span><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Kein Lebenslauf</span><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Wir melden uns persönlich</span></div>
+    </div>
+
+    <div class="form-card">
+      <div class="form-card__head">
+        <div class="progress"><div class="progress__bar" id="progressBar"></div></div>
+        <div class="progress__label"><span id="stepLabel" aria-live="polite">Schritt 1 von 5</span><span>~60 Sek.</span></div>
+      </div>
+      <form class="form-card__body" id="applyForm" novalidate>
+        <input class="hp" type="text" name="firma_website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+        <div class="fstep is-active">
+          <h3>Welcher Hintergrund passt zu dir?</h3>
+          <p class="hint"><b>Pflichtfrage</b> · Was trifft am ehesten zu?</p>
+          <div class="choice-grid" data-field="qualifikation">
+            <label class="choice"><input type="radio" name="qualifikation" value="Technisches Studium" data-ok="1" /><span class="key">A</span><span>Technisches Studium<small>Bildverarbeitung, Maschinenbau, Elektrotechnik, Informatik o.&nbsp;Ä.</small></span></label>
+            <label class="choice"><input type="radio" name="qualifikation" value="Abgeschlossene technische Ausbildung" data-ok="1" /><span class="key">B</span><span>Technische Ausbildung<small>z.&nbsp;B. Mechatroniker, Elektroniker, Techniker</small></span></label>
+            <label class="choice"><input type="radio" name="qualifikation" value="Quereinsteiger mit Berufserfahrung in der Bildverarbeitung" data-ok="1" /><span class="key">C</span><span>Quereinstieg<small>mit Berufserfahrung in der Bildverarbeitung</small></span></label>
+            <label class="choice"><input type="radio" name="qualifikation" value="Nichts davon" /><span class="key">D</span><span>Nichts davon</span></label>
+          </div>
+        </div>
+
+        <div class="fstep">
+          <h3>Womit hast du schon gearbeitet?</h3>
+          <p class="hint"><b class="is-optional">Kein Muss</b> · Mehrfachauswahl möglich.</p>
+          <div class="choice-grid" data-field="software_kenntnisse">
+            <label class="choice"><input type="checkbox" name="software_kenntnisse" value="Visual Studio .NET C#" data-ok="1" /><span class="key">A</span><span>Visual Studio .NET C#</span></label>
+            <label class="choice"><input type="checkbox" name="software_kenntnisse" value="MVTec HALCON" data-ok="1" /><span class="key">B</span><span>MVTec HALCON</span></label>
+            <label class="choice"><input type="checkbox" name="software_kenntnisse" value="COGNEX VisionPro / In-Sight Explorer" data-ok="1" /><span class="key">C</span><span>COGNEX VisionPro / In-Sight</span></label>
+            <label class="choice"><input type="checkbox" name="software_kenntnisse" value="KEYENCE Vision" data-ok="1" /><span class="key">D</span><span>KEYENCE Vision</span></label>
+            <label class="choice"><input type="checkbox" name="software_kenntnisse" value="Noch keines davon" data-none="1" /><span class="key">E</span><span>Noch keines davon</span></label>
+          </div>
+        </div>
+
+        <div class="fstep">
+          <h3>Bist du bereit zu reisen?</h3>
+          <p class="hint"><b class="is-optional">Kein Muss</b> · Du nimmst Systeme direkt beim Kunden in Betrieb.</p>
+          <div class="choice-grid" data-field="reisebereitschaft">
+            <label class="choice"><input type="radio" name="reisebereitschaft" value="Ja, weltweit" data-ok="1" /><span class="key">A</span><span>Ja, weltweit</span></label>
+            <label class="choice"><input type="radio" name="reisebereitschaft" value="Ja, innerhalb Europas" data-ok="1" /><span class="key">B</span><span>Ja, innerhalb Europas</span></label>
+            <label class="choice"><input type="radio" name="reisebereitschaft" value="Nur innerhalb Deutschlands" data-ok="1" /><span class="key">C</span><span>Nur innerhalb Deutschlands</span></label>
+            <label class="choice"><input type="radio" name="reisebereitschaft" value="Keine Reisebereitschaft" /><span class="key">D</span><span>Lieber nicht</span></label>
+          </div>
+        </div>
+
+        <div class="fstep">
+          <h3>Wie gut ist dein Englisch?</h3>
+          <p class="hint"><b class="is-optional">Kein Muss</b> · Für die Arbeit mit internationalen Kunden.</p>
+          <div class="choice-grid" data-field="englischkenntnisse">
+            <label class="choice"><input type="radio" name="englischkenntnisse" value="Fließend / verhandlungssicher" data-ok="1" /><span class="key">A</span><span>Fließend<small>verhandlungssicher</small></span></label>
+            <label class="choice"><input type="radio" name="englischkenntnisse" value="Gut in Wort und Schrift" data-ok="1" /><span class="key">B</span><span>Gut<small>in Wort und Schrift</small></span></label>
+            <label class="choice"><input type="radio" name="englischkenntnisse" value="Grundkenntnisse" /><span class="key">C</span><span>Grundkenntnisse</span></label>
+            <label class="choice"><input type="radio" name="englischkenntnisse" value="Keine Englischkenntnisse" /><span class="key">D</span><span>Kein Englisch</span></label>
+          </div>
+        </div>
+
+        <div class="fstep" id="stepKontakt">
+          <h3>Du hast es fast geschafft</h3>
+          <p class="hint">Wie erreichen wir dich?</p>
+          <div class="frow">
+            <div class="field"><label for="vorname">Vorname *</label><input id="vorname" name="vorname" type="text" autocomplete="given-name" placeholder="Vorname" required /></div>
+            <div class="field"><label for="nachname">Nachname *</label><input id="nachname" name="nachname" type="text" autocomplete="family-name" placeholder="Nachname" required /></div>
+          </div>
+          <div class="field"><label for="telefon">Telefonnummer *</label><input id="telefon" name="telefon" type="tel" inputmode="tel" autocomplete="tel" placeholder="z. B. 0151 23456789" required /></div>
+          <div class="field"><label for="email">E-Mail *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="z. B. max@beispiel.de" required /></div>
+          <p class="consent">Mit dem Absenden willige ich ein, dass die Visuelle Technik GmbH meine Daten zur Bearbeitung meiner Bewerbung verarbeitet (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;a DSGVO). <a href="https://www.visuelle-technik.de/policies/privacy-policy" target="_blank" rel="noopener">Datenschutz</a></p>
+          <div class="form-error" id="formError" role="alert">Das hat leider nicht geklappt. Bitte versuche es noch einmal oder schreib uns: <strong>karriere@visuelle-technik.de</strong></div>
+        </div>
+
+        <div class="result" id="successView" role="status">
+          <div class="result__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <h3>Bewerbung eingegangen</h3>
+          <p>Danke! Wir haben deine Angaben erhalten und <strong>melden uns persönlich bei dir</strong>.</p>
+        </div>
+
+        <div class="result" id="screenoutView" role="status">
+          <div class="result__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></div>
+          <h3>Danke für dein Interesse</h3>
+          <p>Schön, dass du dir die Zeit genommen hast. Für diese Stelle brauchen wir einen technischen Hintergrund, deshalb passt es nach deinen Angaben aktuell leider nicht zum gesuchten Profil. Wir wünschen dir für deinen weiteren Weg alles Gute.<br /><br />Falsch angeklickt? Lade die Seite neu und starte noch einmal.</p>
+        </div>
+
+        <div class="fnav" id="formNav">
+          <button type="button" class="btn--back" id="btnBack" style="visibility:hidden">← Zurück</button>
+          <button type="button" class="btn btn--primary" id="btnNext" disabled>Weiter</button>
+        </div>
+      </form>
+    </div>
+
+    <p class="apply__contact">Lieber direkt schreiben? <a href="mailto:karriere@visuelle-technik.de?subject=Bewerbung%20bei%20Visuelle%20Technik">karriere@visuelle-technik.de</a></p>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="shell">
+    <div style="text-align:center"><span class="kicker">Häufige Fragen</span><h2 class="sec-title" style="margin:0 auto">Kurz &amp; knapp beantwortet</h2></div>
+    <div class="faq">
+      <details><summary>Brauche ich einen Lebenslauf?</summary><div class="faq__a">Nein. Für die Bewerbung reichen vier kurze Fragen und deine Kontaktdaten. Alles Weitere besprechen wir persönlich.</div></details>
+      <details><summary>Welche Voraussetzungen muss ich mitbringen?</summary><div class="faq__a">Du brauchst eines davon: ein technisches Studium, eine abgeschlossene technische Ausbildung oder Berufserfahrung als Quereinsteiger in der Bildverarbeitung. Kenntnisse in C#, HALCON, COGNEX oder KEYENCE sind ein Plus, aber keine Bedingung.</div></details>
+      <details><summary>Kann ich im Homeoffice arbeiten?</summary><div class="faq__a">Ja, nach Vereinbarung. Dazu kommen flexible Arbeitszeiten mit Gleitzeit.</div></details>
+      <details><summary>Ich müsste umziehen. Unterstützt ihr mich?</summary><div class="faq__a">Eine Beteiligung an den Umzugskosten ist möglich. Sprich uns im ersten Gespräch einfach darauf an.</div></details>
+      <details><summary>Wer sieht meine Daten?</summary><div class="faq__a">Deine Daten werden ausschließlich zur Bearbeitung deiner Bewerbung bei der Visuelle Technik GmbH verwendet.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="shell">
+    <div class="footer__grid">
+      <div class="footer__col footer__brand"><img src="bilder/logo-weiss.png" width="300" height="47" alt="Visuelle Technik" loading="lazy" /><p>Systemintegrator für industrielle 2D- und 3D-Bildverarbeitung aus Gengenbach.</p></div>
+      <div class="footer__col"><b>Kontakt</b><ul><li>Grünstraße 39 · 77723 Gengenbach</li><li><a href="tel:+497803926150">07803 92615-0</a></li><li><a href="mailto:karriere@visuelle-technik.de">karriere@visuelle-technik.de</a></li></ul></div>
+      <div class="footer__col"><b>Rechtliches</b><ul><li><a href="https://www.visuelle-technik.de/policies/legal-notice" target="_blank" rel="noopener">Impressum</a></li><li><a href="https://www.visuelle-technik.de/policies/privacy-policy" target="_blank" rel="noopener">Datenschutz</a></li><li><a href="https://www.visuelle-technik.de/" target="_blank" rel="noopener">visuelle-technik.de</a></li></ul></div>
+    </div>
+    <div class="footer__legal"><span>© 2026 Visuelle Technik GmbH</span><span>Karriereseite von <a href="https://www.laendle-digital.com" target="_blank" rel="noopener">Ländle Digital</a></span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  /* LEAD TABLE: wird nur bei vollständiger, qualifizierter Bewerbung aufgerufen. */
+  var WEBHOOK_URL = "https://recruiting.laendle-digital.com/api/eingang/ek_f-CNrCnhC8hnxs4uPQBEt0sjBCn957LA";
+  var STELLE = "Ingenieur/Techniker/Mechatroniker (m/w/d)";
+
+  /* pflicht:true  -> Antwort ohne data-ok beendet die Bewerbung sofort, kein Lead.
+     pflicht:false -> weiter; die Antwort wird mit "(nicht erfüllt)" übertragen. */
+  var QUESTIONS = [
+    { field:"qualifikation",       pflicht:true  },
+    { field:"software_kenntnisse", pflicht:false },
+    { field:"reisebereitschaft",   pflicht:false },
+    { field:"englischkenntnisse",  pflicht:false }
+  ];
+
+  function $(id){ return document.getElementById(id); }
+  var form=$("applyForm"), steps=[].slice.call(form.querySelectorAll(".fstep")), TOTAL=steps.length;
+  var bar=$("progressBar"), label=$("stepLabel"), btnNext=$("btnNext"), btnBack=$("btnBack"), nav=$("formNav");
+  var errBox=$("formError"), successEl=$("successView"), screenoutEl=$("screenoutView");
+  var current=1, submitting=false, locked=false, timer=null;
+
+  function checkedAll(name){ return [].slice.call(form.querySelectorAll('input[name="'+name+'"]:checked')); }
+  function answerOk(name){ return checkedAll(name).some(function(c){ return c.getAttribute("data-ok")==="1"; }); }
+  function text(name){ return form.elements[name].value.trim(); }
+
+  function stepValid(n){
+    var el=steps[n-1];
+    if (el.querySelector(".choice-grid")) return !!el.querySelector(".choice-grid input:checked");
+    return [].every.call(el.querySelectorAll("input[required]"), function(inp){
+      var v=inp.value.trim();
+      if (!v) return false;
+      if (inp.type==="email") return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+      if (inp.type==="tel") return v.replace(/\D/g,"").length>=6;
+      return true;
+    });
+  }
+
+  /* MOBILE LAUFRUHE: Ein Schrittwechsel ändert nur Klassen und Texte. Kein
+     scrollTo, scrollIntoView, focus(), Reload oder Hash-Sprung. */
+  function render(){
+    steps.forEach(function(s,i){ s.classList.toggle("is-active", i===current-1); });
+    bar.style.width=(current/TOTAL*100)+"%";
+    label.textContent="Schritt "+current+" von "+TOTAL;
+    btnBack.style.visibility=current>1?"visible":"hidden";
+    btnNext.textContent=current===TOTAL?"Bewerbung absenden":"Weiter";
+    btnNext.disabled=!stepValid(current);
+    errBox.classList.remove("is-visible");
+  }
+  function next(){
+    clearTimeout(timer);
+    if (locked || submitting || !stepValid(current)) return;
+    var q=QUESTIONS[current-1];
+    if (q && q.pflicht && !answerOk(q.field)){ finish(screenoutEl,"Danke"); return; }
+    if (current===TOTAL){ submit(); return; }
+    current++; render();
+  }
+  btnNext.addEventListener("click", next);
+  btnBack.addEventListener("click", function(){ clearTimeout(timer); if(current>1&&!submitting&&!locked){ current--; render(); } });
+
+  form.querySelectorAll(".choice-grid").forEach(function(grid){
+    grid.addEventListener("change", function(ev){
+      var t=ev.target;
+      if (t.type==="checkbox" && t.checked){
+        /* "Noch keines davon" schließt die übrigen Antworten aus. */
+        grid.querySelectorAll("input").forEach(function(i){ if(i!==t && (t.hasAttribute("data-none")||i.hasAttribute("data-none"))) i.checked=false; });
+      }
+      grid.querySelectorAll(".choice").forEach(function(c){ c.classList.toggle("is-selected", c.querySelector("input").checked); });
+      btnNext.disabled=!stepValid(current);
+      clearTimeout(timer);
+      if (t.type==="radio") timer=setTimeout(next,300);
+    });
+  });
+  $("stepKontakt").addEventListener("input", function(){ btnNext.disabled=submitting||!stepValid(current); });
+  form.addEventListener("submit", function(ev){ ev.preventDefault(); });
+  form.addEventListener("keydown", function(ev){ if(ev.key==="Enter" && ev.target.tagName==="INPUT"){ ev.preventDefault(); next(); } });
+
+  /* PAYLOAD: jedes Feld genau einmal, Vor- und Nachname getrennt, kein
+     kombiniertes Namensfeld und kein Sammelfeld. */
+  function collect(){
+    var data={ vorname:text("vorname"), nachname:text("nachname"), telefon:text("telefon"), email:text("email"), stelle:STELLE };
+    QUESTIONS.forEach(function(q){
+      data[q.field]=checkedAll(q.field).map(function(c){ return c.value; }).join(", ")+(answerOk(q.field)?"":" (nicht erfüllt)");
+    });
+    data.quelle="Karriereseite Visuelle Technik";
+    data.seite=location.href;
+    return data;
+  }
+  function submit(){
+    /* Honeypot: Bots füllen das versteckte Feld, dann kein Lead. */
+    if (form.elements.firma_website.value){ finish(successEl,"Fertig"); return; }
+    submitting=true; btnNext.disabled=true; btnBack.style.visibility="hidden"; btnNext.textContent="Wird gesendet …"; errBox.classList.remove("is-visible");
+    fetch(WEBHOOK_URL,{ method:"POST", headers:{ "Content-Type":"application/json" }, body:JSON.stringify(collect()) })
+      .then(function(res){ if(!res.ok) throw new Error("HTTP "+res.status); submitting=false; finish(successEl,"Fertig"); })
+      .catch(function(){ submitting=false; render(); errBox.classList.add("is-visible"); });
+  }
+  function finish(view,txt){
+    locked=true; nav.style.display="none";
+    steps.forEach(function(s){ s.classList.remove("is-active"); });
+    bar.style.width="100%"; label.textContent=txt; view.classList.add("is-visible");
+  }
+
+  /* Reveal + Sticky-CTA */
+  var revealEls=document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("is-in"); io.unobserve(e.target); } }); },{threshold:.05});
+    revealEls.forEach(function(el){ io.observe(el); });
+    var cta=$("mobileCta"), st={hero:true,form:false,foot:false};
+    document.body.classList.add("has-mobile-cta");
+    var watch=function(key,el,opt){ new IntersectionObserver(function(e){ st[key]=e[e.length-1].isIntersecting; cta.classList.toggle("is-visible", !st.hero&&!st.form&&!st.foot); },opt||{}).observe(el); };
+    watch("hero",$("top")); watch("form",document.querySelector(".form-card"),{rootMargin:"0px 0px -120px 0px"}); watch("foot",document.querySelector("footer"));
+  } else revealEls.forEach(function(el){ el.classList.add("is-in"); });
+
+  /* JobPosting für Google Jobs */
+  var ld=document.createElement("script"); ld.type="application/ld+json";
+  ld.textContent=JSON.stringify({ "@context":"https://schema.org","@type":"JobPosting", title:STELLE,
+    description:document.querySelector(".job__split").innerText, datePosted:"2026-12-22",
+    hiringOrganization:{"@type":"Organization",name:"Visuelle Technik GmbH",sameAs:"https://www.visuelle-technik.de/"},
+    jobLocation:{"@type":"Place",address:{"@type":"PostalAddress",streetAddress:"Grünstraße 39",addressLocality:"Gengenbach",postalCode:"77723",addressRegion:"BW",addressCountry:"DE"}},
+    directApply:true });
+  document.head.appendChild(ld);
+
+  render();
+})();
+</script>
+</body>
+</html>

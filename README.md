@@ -1,0 +1,34 @@
+# Visuelle Technik GmbH – Karriereseite
+
+Recruiting-Landingpage für eine Stelle: **Ingenieur/Techniker/Mechatroniker (m/w/d)**, Gengenbach.
+
+- `index.html` – komplette Seite, kein Build-Schritt
+- `bilder/` – Logos und Fotos von visuelle-technik.de
+- `fonts/` – Hausschrift Assistant, lokal eingebunden
+- `creatives/` – Meta-Creatives und Facebook-Bilder, neu rendern mit `node creatives/build.cjs`
+
+## Live schalten
+
+Settings → Pages → Deploy from a branch → `main` / `(root)`.
+Adresse: https://saviold.github.io/Visuelle-Technik-GmbH/
+
+## Vorfilterung
+
+| # | Feld | Kategorie | Nicht erfüllt bei |
+|---|------|-----------|-------------------|
+| 1 | `qualifikation` | Pflicht | „Nichts davon“: Ende, es wird nichts gesendet |
+| 2 | `software_kenntnisse` | Optional, Mehrfachauswahl | „Noch keines davon“ |
+| 3 | `reisebereitschaft` | Optional | „Keine Reisebereitschaft“ |
+| 4 | `englischkenntnisse` | Optional | Grundkenntnisse oder keine |
+
+Optionale Antworten, die nicht passen, kommen mit dem Zusatz „(nicht erfüllt)“ an.
+Pflicht/optional steht in `QUESTIONS` am Ende der `index.html`, erfüllte Antworten tragen `data-ok="1"`.
+
+## Lead Table
+
+Die URL steht in `WEBHOOK_URL`. Gesendet werden, jeweils genau einmal: `vorname`, `nachname`,
+`telefon`, `email`, `stelle`, die vier Antworten, `quelle` und `seite`.
+
+## Farben
+
+Blau-Grau nach Vorgabe, zentral im `:root`-Block der `index.html`. Das Logo bleibt im Original (Grün/Rot).
